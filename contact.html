@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Misha Munir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-name">MISHA MUNIR</span>
+        <span class="brand-sub">— GRAPHIC DESIGNER &amp; ARTIST</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Selected Works</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <span class="status-pill"><span class="dot"></span> Open for commissions &amp; internships</span>
+        <a href="contact.html" class="text-link">Get in touch &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="contact-layout">
+      <div class="contact-info">
+        <p class="eyebrow">INQUIRIES &amp; OPPORTUNITIES</p>
+        <h1>LET'S BUILD SOMETHING MEANINGFUL TOGETHER</h1>
+        <p>
+          I'm currently open for freelance graphic design commissions, UI/UX collaborations, and creative internships in New York City or remote. Feel free to reach out using the form or email me directly.
+        </p>
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:mishamunir1@gmail.com">mishamunir1@gmail.com</a></p>
+          <p><strong>Location:</strong> New York City, NY</p>
+          <p><strong>Education:</strong> Interactive Media Arts, NYU</p>
+        </div>
+      </div>
+
+      <form class="contact-form" action="mailto:mishamunir1@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Jordan Taylor" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="jordan@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="project-type">Inquiry Type</label>
+          <select id="project-type" name="project-type">
+            <option value="internship">Internship / Role Opportunity</option>
+            <option value="branding">Graphic Design &amp; Branding Commission</option>
+            <option value="uiux">UI/UX or Web Design Project</option>
+            <option value="collaboration">Creative Collaboration</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about the project, role, or timeline..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message &rarr;</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Misha Munir. Designed &amp; coded from scratch.</p>
+      <div class="footer-links">
+        <a href="index.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
